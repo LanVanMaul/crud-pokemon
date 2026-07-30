@@ -1,6 +1,9 @@
 import React from "react";
 import { useState, useEffect } from "react";
 import './Menu.css';
+import pokemonLogo from '../assets/pokemonLogo.png';
+import pokeBall from '../assets/pokeball.png';
+
 
 const Menu = () =>{
     // mi bloque de use state para declarar la variable de estado menuOptions y la función setMenuOptions para actualizarla. Inicialmente, menuOptions se establece en null.
@@ -8,27 +11,21 @@ const Menu = () =>{
     
     // useEffect funcion que se lee al primer renderizado del componente
     useEffect(()=>{
-        setMenuOptions([
-            {id:1, name:"Home"},
-            {id:2, name:"About"},
-            {id:3, name:"Contact"}
-        ]);
+        
     },[]);
 
-    // return es la función que devuelve el contenido del componente Menu. Renderiza un encabezado "Menu" 
+    
     return (
-        <div>
-            <h1>Menu</h1>
-            <ul>
-                {menuOptions?.map(item => (
-                    <li 
-                    className="item"
-                    key={item.id}
-                    >
-                        {item.name}
-                    </li>
-                ))}
-            </ul>
+        <div className="menu">
+            <div className="leftContainer">
+                <img src={pokemonLogo} alt="pokemon logo" className="pokemonLogo"/>
+            </div>
+            <div className="centerContainer">
+                <h1>Pokemon Deck</h1>
+            </div>
+            <div className="rightContainer">
+                <img src={pokeBall} alt="pokeball" className="pokeBall"/>
+            </div>
         </div>
     )
 };

@@ -1,18 +1,15 @@
 import './App.css';
-import Menu from "./menu/Menu.jsx";
-import Counter from "./counter/Counter.jsx"
-import TextChange from "./text/TextChange.jsx"
+import Menu from './menu/Menu';  
+import PokeList from './pokeList/PokeList';
 
 function App() {
 
   return (
     <>
-    <h1>Pokemon CRUD</h1>
-    <Counter/>
-    <Menu/>
-    <TextChange/>
+      <Menu/>
+      <PokeList/>
    </>
   )
-}
+};
 
-export default App
+export default App;
