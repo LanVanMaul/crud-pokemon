@@ -1,0 +1,15 @@
+.pokeListContainer {
+    flex: 1;
+    flex-direction: row;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin: 60px 80px;
+}
+
+.card {
+    flex: 1;
+    height: 400px;
+    background-color: blueviolet;
+    border-radius: 15px;
+}
